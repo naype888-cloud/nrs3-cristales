@@ -160,6 +160,10 @@ Sur le cube complet, le même état sature la relation de chaque axe à 2 ou 3 p
 
 ## 🔬 Les contributions Physlib utilisées
 
+<details>
+<summary><b>🔬 Les contributions Physlib utilisées (7 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | PR Physlib | Fichier | Énoncé | Étape |
 |:---:|:---|:---|:---:|
 | [PR 1771](https://github.com/leanprover-community/physlib/pull/1771) (Tom Diem) | `Crystal/PointGroup/Cubic`, `Hypercubic` | Groupes ponctuels cubiques : 48 | 1 |
@@ -170,11 +174,17 @@ Sur le cube complet, le même état sature la relation de chaque axe à 2 ou 3 p
 | **#2096** | `TightBindingChain/Open/Basic` | La chaîne ouverte est le saut du graphe chemin de Mathlib | 7 |
 | branche `cristales-435` | `Crystal/Inversion`, `LittleGroup`, `GroupVelocity` | Inversion, petit groupe, vitesse de groupe | 2, 3, 4 |
 
+</details>
+
 L’argument complet des liaisons, lemme par lemme, avec ce qui reste ouvert : [ENLACES.md](ENLACES.md).
 
 ---
 
 ## 📚 Catalogue des modules Lean
+
+<details>
+<summary><b>📚 Catalogue des modules Lean (7 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Module | Déclaration principale | Signification | `sorry` |
 |:---|:---|:---|:---:|
@@ -186,6 +196,8 @@ L’argument complet des liaisons, lemme par lemme, avec ce qui reste ouvert : [
 | [`NRS3Cristales/SchurCubo.lean`](NRS3Cristales/SchurCubo.lean) | `tension_parteFCC_eq_zero` | Tension nulle de la partie fcc de l’état de courant maximal | 0 |
 | [`NRS3Cristales/FccRefinado.lean`](NRS3Cristales/FccRefinado.lean) | `banda_fcc_refinada` | Bande fcc raffinée égale au carré de la bande cubique | 0 |
 
+</details>
+
 ### Portée
 
 * Les lemmes d’inversion, petit groupe et vitesse de groupe proviennent de la branche `cristales-435` du fork `naype888-cloud/physlib` (`cede8e00`) ; les groupes ponctuels, Robertson et `axisStep` sont fusionnés dans `leanprover-community/physlib`.
@@ -193,6 +205,10 @@ L’argument complet des liaisons, lemme par lemme, avec ce qui reste ouvert : [
 ---
 
 ## 🏛️ La mosaïque
+
+<details>
+<summary><b>🏛️ La mosaïque (16 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Dépôt | Objet |
 |:---|:---|
@@ -213,9 +229,15 @@ L’argument complet des liaisons, lemme par lemme, avec ce qui reste ouvert : [
 | [`14 · nrs3-uncertainty-cone`](https://github.com/naype888-cloud/nrs3-uncertainty-cone) | Cône de lumière futur et cercle de Minkowski : structure causale sous revêtement SL(2, ℂ) |
 | [`15 · lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | 53 PRs fusionnées dans leanprover-community/physlib : catalogue de preuves formelles, `0 sorry`, ZFC |
 
+</details>
+
 ---
 
 ## ⏱️ Chronologie historique (1911–1945)
+
+<details>
+<summary><b>⏱️ Chronologie historique (1911–1945) (7 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Année | Événement | Ici |
 |:---:|:---|:---|
@@ -226,6 +248,8 @@ L’argument complet des liaisons, lemme par lemme, avec ce qui reste ouvert : [
 | **1931–32** | Wigner : théorie des groupes ; le renversement du temps est antiunitaire | `inversionReversal` |
 | **1934** | Robertson : le déterminant pour plusieurs observables | `AlgState.robertson_det` |
 | **1936** | Bouckaert, Smoluchowski et Wigner : le petit groupe de chaque k | `covariance_hopping_position_littleGroup` |
+
+</details>
 
 **Antécédents et outils hors de la fenêtre.** Bravais (1848), Cayley (1878), Følner (1955), Lean 4, Mathlib et Physlib.
 ---
